@@ -1,12 +1,12 @@
-- title: Bilgisayar Mühendisliği
-  company: null
-  type: Yüksek Lisans
-  start: Planlanıyor
-  end: Planlanıyor
-  location: null
-  mode: null
-  active: false
-  planned: true
+# - title: Bilgisayar Mühendisliği
+#   company: null
+#   type: Yüksek Lisans
+#   start: Planlanıyor
+#   end: Planlanıyor
+#   location: null
+#   mode: null
+#   active: false
+#   planned: true
 
 - title: Yönetim Bilişim Sistemleri
   company: Anadolu Üniversitesi
